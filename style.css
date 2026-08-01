@@ -1,0 +1,76 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    background-image: linear-gradient(to bottom, #414141, #000000);
+    font-family: sans-serif;
+    margin: 0;
+    margin-top: 10px;
+    min-height: 100vh;
+}
+
+.topo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.informacoes{
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    gap: 0;
+    height: 40px;
+}
+
+.informacoes h1 {
+    margin: 4px 0 4px 0;
+}
+
+.painel h6 {
+    margin: 0;
+    font-weight: normal;
+    color: #b3b3b3;
+    margin-top: 5px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.painel{
+    margin-top: 10px;
+}
+
+#mais{
+    margin-top: 15px;
+    font-size: 25px;
+    font: bolder;
+}
+
+#barra-progresso{
+    background-color: rgb(139, 153, 156);
+    color: white;
+    width: 100%;
+    margin-top: 40px;
+    height: 3px;
+    border-radius: 15px;
+}
+.progresso-atual{
+    height: inherit;
+    width: 50%;
+    background-color: white;
+    border-radius: inherit;
+}
+.botoes{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.botoesmeio{
+    font-size: 50px;
+}
