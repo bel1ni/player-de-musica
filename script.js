@@ -59,8 +59,8 @@ function playOuPause() {
 }
 
 function inicializar() {
-    capa.src = `./src/${playlist[index].file}.png`;
-    musica.src = `./src/${playlist[index].file}.mp3`;
+    capa.src = `${playlist[index].file}.png`;
+    musica.src = `${playlist[index].file}.mp3`;
     nomeMusica.innerText = playlist[index].nomeMusica;
     nomeBanda.innerText = playlist[index].artist;
     document.body.style.backgroundImage = `linear-gradient(to bottom, ${playlist[index].color})`;
